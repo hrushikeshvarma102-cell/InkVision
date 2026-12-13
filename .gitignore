@@ -1,0 +1,30 @@
+# Dataset
+*.npz
+data/
+datasets/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+kaggle.json
+
+# IDE files
+.vscode/
+.github/modernize/
+
+# Temporary files
+*.zip
+*.log
+.cache/
