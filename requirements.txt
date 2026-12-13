@@ -8,4 +8,8 @@ opencv-python
 gradio
 pillow
 kagglehub
-jupyter
+jupytertorch
+torchvision
+transformers
+accelerate
+sentencepiece
